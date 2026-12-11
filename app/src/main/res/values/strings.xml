@@ -9,7 +9,7 @@
     <string name="thm_btn_dark">Dark theme</string>
     <string name="thm_btn_light">Light theme</string>
 
-    <string name="termux_installed">✅ Termux has been installed</string>
+    <string name="termux_installed">✅ Termux installed</string>
     <string name="termux_not_installed">❌ Termux not found</string>
 
     <string name="has_perm">✅ RUN_COMMAND permission granted</string>

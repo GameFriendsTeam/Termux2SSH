@@ -16,6 +16,7 @@
         app:contentInsetStart="0dp"
         app:contentInsetStartWithNavigation="0dp"
         app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
 
@@ -25,7 +26,6 @@
             android:layout_height="wrap_content"
             android:layout_gravity="start|center_vertical"
             android:background="?attr/selectableItemBackgroundBorderless"
-            android:contentDescription="Close"
             android:padding="12dp"
             android:scaleType="fitCenter"
             app:srcCompat="?attr/actionModeCloseDrawable" />
@@ -39,6 +39,15 @@
             android:textColor="?attr/colorOnPrimary"
             android:textSize="22sp"
             android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/btn_language"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_gravity="end"
+            android:layout_marginEnd="8dp"
+            android:visibility="gone"
+            app:srcCompat="@drawable/ic_language" />
 
     </androidx.appcompat.widget.Toolbar>
 
